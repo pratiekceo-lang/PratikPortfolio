@@ -102,10 +102,10 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onViewPortfolio, onHir
               {/* Professional Portrait Photograph */}
               <div className="relative w-[90%] h-[90%] rounded-full overflow-hidden border-4 border-white shadow-xl z-10 bg-[#E8DDD4]">
                 <img
-                  src="/assets/aistudio/Gemini_Generated_Image_qutxgtqutxgtqutx_843bba3d.png"
+                  src="/assets/aistudio/WhatsApp_Image_2026-12-18_at_12.00.07_PM_1450319b.jpeg"
                   alt="Pratik — Web Designer & Developer"
                   referrerPolicy="no-referrer"
-                  className="w-full h-full object-cover object-[center_20%] hover:scale-105 transition-transform duration-500"
+                  className="w-full h-full object-cover object-[center_15%] hover:scale-105 transition-transform duration-500"
                 />
               </div>
 
